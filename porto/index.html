@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Star</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Stars Background -->
+  <div id="stars-container"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-star">&#10022;</span> Portfolio Titik
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">&#10022; Hallo, saya</p>
+      <h1 class="hero-name">Titik Hikmahtun</h1>
+      <h2 class="hero-title">"trust the<span class="highlight"> process"</span></h2>
+      <p class="hero-desc">
+        Saya Titik Hikmahtun. Siswi dari SMKN 1 Rembang jurusan Rekayasa Perangkat Lunak. Saya senang membangun aplikasi web yang innteraktif dan ramah pengguna.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">My Project &#10022;</a>
+        <a href="#contact" class="btn btn-outline">Contact</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/Titik2124" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="GitHub">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/_.str4ykizs" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="Instagram">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@sukatarow2" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="TikTok">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-number">2+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-number">RPL</span>
+          <span class="stat-label">Student</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-number">SMK</span>
+          <span class="stat-label">N 1 Rembang</span>
+        </div>
+      </div>
+      <div class="hero-stars">
+        <span class="floating-star s1">&#10022;</span>
+        <span class="floating-star s2">&#10023;</span>
+        <span class="floating-star s3">&#10022;</span>
+        <span class="floating-star s4">&#10023;</span>
+        <span class="floating-star s5">&#10022;</span>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="avatar-ring">
+        <div class="avatar-placeholder">
+          <img src="../images/star.jpeg" alt="Profile Photo" />
+        </div>
+      </div>
+      <span class="orbit-star os1">&#10022;</span>
+      <span class="orbit-star os2">&#10023;</span>
+      <span class="orbit-star os3">&#10022;</span>
+    </div>
+    <div class="scroll-indicator">
+      <span class="scroll-star">&#10022;</span>
+      <span class="scroll-arrow"></span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="section-header">
+      <span class="section-star">&#10022;</span>
+      <h2>About Me</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="about-content">
+      <div class="about-image">
+        <div class="about-img-wrapper">
+          <div class="about-placeholder">
+            <img src="../images/ftabout.jpeg" alt="About Photo" />
+          </div>
+          <span class="about-star a1">&#10022;</span>
+          <span class="about-star a2">&#10023;</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <h3>StarMoon <span class="star-inline">&#10022;</span></h3>
+        <p>
+          Hai, saya Titik Hikmahtun. Saya sangat menyukai desain bernuansa ungu soft yang dipadukan dengan elemen bintang,
+          hal-hal lucu seperti Lotso, serta vibe yang hangat. Selain gemar membuat portofolio yang estetik dan bermakna,
+          saya juga menyukai rasa taro dan hal-hal sederhana yang membawa kebahagiaan. Dalam berkarya, saya selalu berusaha
+          memberikan sentuhan personal agar hasilnya terasa unik dan benar-benar merepresentasikan diri saya</p>
+        <h4 class="favorites-title">&#10022; My Favorites</h4>
+        <div class="favorites-grid">
+          <div class="fav-card fav-purple">
+            <span class="fav-emoji">&#127783;</span>
+            <span class="fav-label">Warna</span>
+            <span class="fav-value">Ungu Soft</span>
+          </div>
+          <div class="fav-card fav-taro">
+            <span class="fav-emoji">&#127855;</span>
+            <span class="fav-label">Rasa Favorit</span>
+            <span class="fav-value">Taro</span>
+          </div>
+          <div class="fav-card fav-lotso">
+            <span class="fav-emoji">&#129528;</span>
+            <span class="fav-label">Karakter</span>
+            <span class="fav-value">Lotso</span>
+          </div>
+          <div class="fav-card fav-star">
+            <span class="fav-emoji">&#10022;</span>
+            <span class="fav-label">Elemen</span>
+            <span class="fav-value">Bintang</span>
+          </div>
+          <div class="fav-card fav-vibe">
+            <span class="fav-emoji">&#9728;</span>
+            <span class="fav-label">Vibe</span>
+            <span class="fav-value">Hangat</span>
+          </div>
+          <div class="fav-card fav-hobby">
+            <span class="fav-emoji">&#128214;</span>
+            <span class="fav-label">Hobi</span>
+            <span class="fav-value">Membaca</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <div class="section-header">
+      <span class="section-star">&#10022;</span>
+      <h2>My Skills</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="skills-content">
+      <div class="skill-card">
+        <div class="skill-icon">
+          <svg viewBox="0 0 128 128" width="48" height="48"><path fill="#E44D26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z"/><path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z"/><path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z"/><path fill="#fff" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z"/></svg>
+        </div>
+        <h3>HTML</h3>
+        <p>Semantic markup, responsive design, Flexbox, Grid, animations, and modern CSS techniques.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">
+          <svg viewBox="0 0 128 128" width="48" height="48"><path fill="#1572B6" d="M18.814 114.123L8.76 1.352h110.48l-10.064 112.754-45.243 12.543z"/><path fill="#33A9DC" d="M64.001 117.064l36.559-10.136 8.601-96.356h-45.16z"/><path fill="#fff" d="M64.001 51.429h18.302l1.264-14.163H64.001V24.208h34.682l-.332 3.711-3.4 38.114H64.001z"/><path fill="#EBEBEB" d="M64.083 87.349l-.061.018-15.403-4.159-.985-11.031H33.752l1.937 21.718 28.332 7.863.062-.018z"/><path fill="#fff" d="M81.127 64.675l-1.666 18.522-15.426 4.155v14.39l28.354-7.858.208-2.337 2.406-26.872z"/><path fill="#EBEBEB" d="M64.048 24.208v13.058H30.64l-.277-3.108-.634-7.08-.329-3.87zm-.047 27.221v13.058H46.219l-.277-3.108-.634-7.08-.329-3.87z"/></svg>
+        </div>
+        <h3>CSS</h3>
+        <p>Responsive design, Flexbox, Grid, animations, and modern CSS techniques.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">
+          <svg viewBox="0 0 128 128" width="48" height="48"><path fill="#F0DB4F" d="M1.408 1.408h125.184v125.185H1.408z"/><path fill="#323330" d="M116.347 96.736c-.917-5.711-4.641-10.508-15.688-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.356 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.711-5.973 6.881-4.26 18.856 2.975 23.649 7.104 5.332 17.54 6.545 18.878 11.531 1.29 6.107-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949-4.688 2.713-4.688 2.713-9.508 5.485 1.143 2.499 2.344 3.63 4.26 5.795 9.068 9.198 31.76 8.746 35.83-5.173.165-.478 1.261-3.666.388-8.363zM69.462 58.943H57.753l-.048 30.272c0 6.438.333 12.34-.714 14.173-1.713 3.6-6.163 3.13-8.186 2.427-2.059-1.012-3.106-2.451-4.319-4.485-.333-.584-.583-1.036-.667-1.071l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901 4.462 2.678 10.459 3.499 16.731 2.059 4.082-1.189 7.603-3.652 9.448-7.401 2.666-4.915 2.094-10.864 2.07-17.444.06-10.735.001-21.468.001-32.237z"/></svg>
+        </div>
+        <h3>JavaScript</h3>
+        <p>ES6+, DOM manipulation, async programming, APIs, and modern JS frameworks.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">
+          <img src="../images/canva-removebg-preview.png" alt="Canva" width="48" height="48" />
+        </div>
+        <h3>Canva</h3>
+        <p>Graphic design, social media content, presentations, and visual branding.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">
+          <img src="../images/capcutbaru-removebg-preview.png" alt="CapCut" width="550" height="550" class="skill-icon-lg" />
+        </div>
+        <h3>CapCut</h3>
+        <p>Video editing, transitions, effects, and content creation for social media.</p>
+      </div>
+      <div class="skill-card">
+         <div class="skill-icon">
+          <img src="../images/figmabaru-removebg-preview.png" alt="Figma" width="550" height="550" class="skill-icon-lg" />
+        </div>
+        <h3>Figma</h3>
+        <p>UI/UX design, prototyping, design systems, and collaborative interface creation.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">
+          <img src="../images/word-removebg-preview.png" alt="Microsoft Word" width="48" height="48" />
+        </div>
+        <h3>Microsoft Word</h3>
+        <p>Document creation, formatting, reports, and professional writing.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">
+          <img src="../images/excel-removebg-preview.png" alt="Microsoft Excel" width="48" height="48" />
+        </div>
+        <h3>Microsoft Excel</h3>
+        <p>Spreadsheets, data analysis, formulas, charts, and data management.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">
+          <img src="../images/qoder-removebg-preview.png" alt="Qoder" width="48" height="48" />
+        </div>
+        <h3>Qoder</h3>
+        <p>AI-powered coding assistant, code generation, and intelligent development workflows.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">
+          <img src="../images/vscode-removebg-preview.png" alt="VS Code" width="48" height="48" />
+        </div>
+        <h3>VS Code</h3>
+        <p>Code editing, debugging, extensions, and integrated terminal for development.</p>
+      </div>
+    </div>
+    <div class="skills-deco">
+      <span class="deco-star sd1">&#10022;</span>
+      <span class="deco-star sd2">&#10023;</span>
+      <span class="deco-star sd3">&#10022;</span>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="section-header">
+      <span class="section-star">&#10022;</span>
+      <h2>My Projects</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="projects-grid">
+      <a href="https://zesty-kheer-471806.netlify.app" target="_blank" rel="noopener noreferrer" class="project-card project-card-link">
+        <div class="project-image">
+          <img src="../images/project1.jpg" alt="Project Thumbnail" class="project-thumb" />
+          <span class="project-star">&#10022;</span>
+        </div>
+        <div class="project-info">
+          <h3>My Website Chatime &#8599;</h3>
+          <p>Chatime's website with a purple theme.</p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://www.figma.com/design/eCTQx2kV8ZpctCZIp5QPjw/t-fi?m=auto&t=NHiu3UsBpEELd8hN-6" target="_blank" rel="noopener noreferrer" class="project-card project-card-link">
+        <div class="project-image">
+          <img src="../images/figmaprojek.jpg" alt="Figma Project" class="project-thumb" />
+          <span class="project-star">&#10023;</span>
+        </div>
+        <div class="project-info">
+          <h3>Figma Design coffeshop &#8599;</h3>
+          <p>UI/UX design project created in Figma with modern layout and visual concepts.</p>
+          <div class="project-tags">
+            <span class="tag">Figma</span>
+            <span class="tag">UI/UX</span>
+            <span class="tag">Design</span>
+          </div>
+        </div>
+      </a>
+      <div class="project-card project-card-empty">
+        <div class="project-image">
+          <div class="project-placeholder">
+            <span class="placeholder-icon">&#10022;</span>
+            <span class="placeholder-text">Coming Soon</span>
+          </div>
+          <span class="project-star">&#10022;</span>
+        </div>
+        <div class="project-info">
+          <h3>Project Soon</h3>
+          <p>Next project is on the way. Stay tuned!</p>
+        </div>
+      </div>
+
+      <div class="project-card project-card-empty">
+        <div class="project-image">
+          <div class="project-placeholder">
+            <span class="placeholder-icon">&#10023;</span>
+            <span class="placeholder-text">Coming Soon</span>
+          </div>
+          <span class="project-star">&#10023;</span>
+        </div>
+        <div class="project-info">
+          <h3>Project Soon</h3>
+          <p>Next project is on the way. Stay tuned!</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="reviews">
+    <div class="section-header light">
+      <span class="section-star">&#10022;</span>
+      <h2>Motivasi</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="reviews-slider">
+      <div class="reviews-track" id="reviewsTrack">
+        <div class="review-card quote-card">
+          <span class="quote-icon">&#10077;</span>
+          <p class="review-text">
+            "Setiap baris kode adalah kesempatan untuk menciptakan sesuatu yang bermakna."
+          </p>
+          <span class="review-deco-star">&#10022;</span>
+        </div>
+
+        <div class="review-card quote-card">
+          <span class="quote-icon">&#10077;</span>
+          <p class="review-text">
+            "Jangan takut untuk memulai, takutlah jika tidak pernah mencoba."
+          </p>
+          <span class="review-deco-star">&#10023;</span>
+        </div>
+
+        <div class="review-card quote-card">
+          <span class="quote-icon">&#10077;</span>
+          <p class="review-text">
+            "Kreativitas adalah kecerdasan yang sedang bersenang-senang."
+          </p>
+          <span class="review-deco-star">&#10022;</span>
+        </div>
+
+        <div class="review-card quote-card">
+          <span class="quote-icon">&#10077;</span>
+          <p class="review-text">
+            "Mimpi tidak menjadi kenyataan melalui sihir; butuh keringat, tekad, dan kerja keras."
+          </p>
+          <span class="review-deco-star">&#10023;</span>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-btn" id="prevBtn" aria-label="Previous">&#10094;</button>
+        <div class="slider-dots" id="sliderDots"></div>
+        <button class="slider-btn" id="nextBtn" aria-label="Next">&#10095;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="section-header">
+      <span class="section-star">&#10022;</span>
+      <h2>Get In Touch</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="contact-content">
+      <div class="contact-info">
+        <h3>Star-team <span class="star-inline">&#10022;</span></h3>
+        <p>
+          Ada ide keren yang ingin kamu buat? Ceritain ke aku, kita obrolin gimana caranya biar jadi kenyataan.
+        </p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="contact-icon">&#9993;</span>
+            <div>
+              <h4>Email</h4>
+              <p>hello@tartarowt.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">&#9742;</span>
+            <div>
+              <h4>Phone</h4>
+              <p>+62 823 2472 6190</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">&#9873;</span>
+            <div>
+              <h4>Location</h4>
+              <p>Rembang, Purbalingga</p>
+            </div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="GitHub">&#9733;</a>
+          <a href="#" class="social-link" aria-label="LinkedIn">&#9733;</a>
+          <a href="#" class="social-link" aria-label="Twitter">&#9733;</a>
+          <a href="#" class="social-link" aria-label="Instagram">&#9733;</a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact" />
+        <p style="display:none">
+          <label>Don't fill this out: <input name="bot-field" /></label>
+        </p>
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <span class="form-star">&#10022;</span>
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Your Email" required id="emailInput" />
+          <span class="form-star">&#10022;</span>
+          <span class="email-error" id="emailError">Please use a valid email (gmail.com, yahoo.com, outlook.com, etc.)</span>
+        </div>
+        <div class="form-group">
+          <input type="text" name="subject" placeholder="Subject" required />
+          <span class="form-star">&#10022;</span>
+        </div>
+        <div class="form-group">
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          <span class="form-star">&#10022;</span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          Send Sinyal ke Bumi &#10022;
+        </button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <a href="#home" class="logo footer-logo">
+        <span class="logo-star">&#10022;</span> Portfolio
+      </a>
+      <p>&copy; 2026 star. Crafted with &#10022; and passion.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
